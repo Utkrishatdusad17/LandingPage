@@ -1,0 +1,113 @@
+/* --- 1. Global Reset & Box Model --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Crucial for preventing overlap */
+}
+
+/* Variables for Color Palette (Warm Rustic) */
+:root {
+    --bg-dark: #2c1e16; /* Deep brown */
+    --text-light: #fdfbf7; /* Cream */
+    --accent-green: #2e4a3b; /* Forest green */
+    --accent-hover: #3d634f;
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Lato', sans-serif;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+/* --- 2. Navigation Bar --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    background-color: var(--bg-dark);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-light);
+    font-weight: 400;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--accent-green);
+}
+
+/* --- 3. Buttons --- */
+.btn-nav, .btn-primary {
+    text-decoration: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-nav {
+    border: 1px solid var(--accent-green);
+    color: var(--text-light);
+}
+
+.btn-nav:hover {
+    background-color: var(--accent-green);
+}
+
+.btn-primary {
+    background-color: var(--accent-green);
+    color: var(--text-light);
+    display: inline-block;
+    margin-top: 2rem;
+    font-size: 1.1rem;
+}
+
+.btn-primary:hover {
+    background-color: var(--accent-hover);
+}
+
+/* --- 4. Hero Section --- */
+.hero {
+    /* Replace the URL below with a high-quality food or restaurant image */
+    background-image: linear-gradient(rgba(44, 30, 22, 0.7), rgba(44, 30, 22, 0.7)), url('https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=1934&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    font-family: var(--font-heading);
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
